@@ -1,0 +1,41 @@
+LICENCES DES ICÔNES GRAPHIQUES
+
+Projet : CV en ligne - Devoir n°3 HTML/CSS
+Auteur du projet : Vincent RENAU
+Centre Européen de Formation
+Date de vérification : 09/12/2026
+
+RESSOURCES GRAPHIQUES
+
+Bibliothèque : Font Awesome Free
+Version : 7.3.1
+Copyright : 2026 Fonticons, Inc.
+
+Licence : Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Site officiel :
+https://fontawesome.com/
+
+Licence officielle :
+https://fontawesome.com/license/free
+
+Texte de la licence :
+https://creativecommons.org/licenses/by/4.0/
+
+Fichiers concernés :
+
+- adresse.svg
+- github.svg
+- instagram.svg
+- linkedin.svg
+- mail.svg
+- permis.svg
+- telephone.svg
+
+Les fichiers SVG ont été renommés pour faciliter la maintenance du projet.
+
+Les mentions originales de copyright et de licence sont conservées dans les fichiers SVG.
+
+Les logos des réseaux sociaux restent la propriété de leurs titulaires respectifs.
+
+Ces ressources sont utilisées dans le cadre d'un projet pédagogique de développement web.
